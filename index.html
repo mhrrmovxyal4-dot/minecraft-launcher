@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Launcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- AD YAZMA EKRANI -->
+    <div id="username-screen">
+        <div class="menu">
+            <h1>MINECRAFT</h1>
+            <p>Oyuna xoş gəlmisən!</p>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Minecraft adını yaz"
+                maxlength="16"
+                autocomplete="off"
+            >
+
+            <button onclick="startLauncher()">TAMAM</button>
+        </div>
+    </div>
+
+    <!-- ƏSAS MENYU -->
+    <div id="launcher" class="hidden">
+        <div class="menu">
+            <h1>MINECRAFT</h1>
+            <p>MACƏRA SƏNİ GÖZLƏYİR</p>
+
+            <button class="play-button" onclick="startGame()">
+                ▶ PLAY
+            </button>
+        </div>
+    </div>
+
+    <!-- OYUN EKRANI -->
+    <div id="game-screen" class="hidden">
+        <button id="exit-game" onclick="exitGame()">✕</button>
+
+        <iframe
+            id="minecraft-frame"
+            title="Minecraft"
+            src="about:blank"
+            allow="fullscreen; gamepad"
+        ></iframe>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.72)),
+        url("https://4kwallpapers.com/images/wallpapers/minecraft-deluxe-5120x2880-26243.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+/* EKRANLAR */
+#username-screen,
+#launcher {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* MENYU */
+.menu {
+    width: 90%;
+    max-width: 520px;
+    padding: 45px 35px;
+    text-align: center;
+    background: rgba(15, 20, 15, 0.78);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    box-shadow: 0 15px 60px rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(8px);
+}
+
+.menu h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    font-weight: 1000;
+    letter-spacing: 4px;
+    color: #ffffff;
+    text-shadow: 4px 5px 0 #333333;
+    margin-bottom: 14px;
+}
+
+.menu p {
+    color: #d5d5d5;
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+/* AD INPUT */
+.menu input {
+    display: block;
+    width: 100%;
+    height: 52px;
+    margin-bottom: 17px;
+    padding: 0 16px;
+    border: 2px solid #777;
+    border-radius: 5px;
+    outline: none;
+    background: rgba(0, 0, 0, 0.65);
+    color: white;
+    font-size: 17px;
+    text-align: center;
+}
+
+.menu input:focus {
+    border-color: #62c94b;
+}
+
+/* DÜYMƏLƏR */
+.menu button {
+    width: 100%;
+    min-height: 55px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(#65d94e, #318b29);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    text-shadow: 1px 2px 2px #24551e;
+    box-shadow: 0 5px 0 #205d1d;
+    transition: 0.15s;
+}
+
+.menu button:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+.menu button:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #205d1d;
+}
+
+/* PLAY DÜYMƏSİ */
+.play-button {
+    height: 65px;
+    font-size: 25px !important;
+}
+
+/* OYUN EKRANI */
+#game-screen {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    z-index: 10;
+}
+
+#minecraft-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+#exit-game {
+    position: absolute;
+    z-index: 20;
+    top: 12px;
+    right: 15px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.75);
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* TELEFON */
+@media (max-width: 600px) {
+    .menu {
+        padding: 35px 22px;
+    }
+
+    .menu h1 {
+        letter-spacing: 2px;
+    }
+}
